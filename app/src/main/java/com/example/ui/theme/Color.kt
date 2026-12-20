@@ -1,0 +1,35 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Obsidian Telemetry — Dark Palette (Default, AMOLED-friendly for Galaxy S8)
+val ObsidianBg = Color(0xFF0B0F14)
+val ObsidianSurface = Color(0xFF131A23)
+val ObsidianSurfaceElevated = Color(0xFF1A2431)
+val ObsidianOutline = Color(0xFF263345)
+val CyanAccent = Color(0xFF22D3EE)
+val CyanContainer = Color(0xFF0E3A47)
+val EmeraldAccent = Color(0xFF34D399)
+val EmeraldContainer = Color(0xFF0D382B)
+val AmberAccent = Color(0xFFFBBF24)
+val AmberContainer = Color(0xFF3D2E0A)
+val CoralAccent = Color(0xFFF87171)
+val CoralContainer = Color(0xFF44181A)
+val TextPrimaryDark = Color(0xFFE6EDF5)
+val TextMutedDark = Color(0xFF8FA3B8)
+
+// Crisp Slate — Light Palette
+val MistBg = Color(0xFFF1F5F9)
+val MistSurface = Color(0xFFFFFFFF)
+val MistSurfaceElevated = Color(0xFFE7EEF6)
+val MistOutline = Color(0xFFCBD5E1)
+val TealPrimary = Color(0xFF0891B2)
+val TealContainer = Color(0xFFCFFAFE)
+val ForestEmerald = Color(0xFF059669)
+val ForestContainer = Color(0xFFD1FAE5)
+val OchreAmber = Color(0xFFD97706)
+val OchreContainer = Color(0xFFFEF3C7)
+val CrimsonCoral = Color(0xFFDC2626)
+val CrimsonContainer = Color(0xFFFEE2E2)
+val TextPrimaryLight = Color(0xFF0F172A)
+val TextMutedLight = Color(0xFF475569)

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RAM Utility</string>
+    <string name="accessibility_desc">Automates tapping Force Stop in App Info so you can batch-close stubborn background apps without root.</string>
+    <string name="widget_ram_bar_label">RAM Monitor &amp; Refresh</string>
+    <string name="widget_ram_bar_desc">Shows free RAM with a 1-tap refresh button.</string>
+    <string name="widget_ram_compact_label">1-Tap RAM Boost</string>
+    <string name="widget_ram_compact_desc">Compact quick button to refresh RAM from your homescreen.</string>
+</resources>
